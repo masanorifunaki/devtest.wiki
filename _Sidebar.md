@@ -1,1 +1,2 @@
+[セミコロン「;」の記述ルール](https://github.com/masanorifunaki/devtest/wiki/%E3%82%BB%E3%83%9F%E3%82%B3%E3%83%AD%E3%83%B3%E3%80%8C;%E3%80%8D%E3%81%AE%E8%A8%98%E8%BF%B0%E3%83%AB%E3%83%BC%E3%83%AB)  
 [サイドバーを編集](https://github.com/masanorifunaki/devtest/wiki/_edit)
